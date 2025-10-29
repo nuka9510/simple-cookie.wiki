@@ -3,4 +3,4 @@
 
 ***
 
-## [Interfaces](https://github.com/nuka9510/simple-cookie/wiki/Interfaces)
+## [Types](https://github.com/nuka9510/simple-cookie/wiki/Types)
