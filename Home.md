@@ -95,7 +95,7 @@ simpleCookie.Cookie.setCookie(cookie);
 
 ---
 
-### Example
+## Example
 
 ```
 ┌── js
