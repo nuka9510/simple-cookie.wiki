@@ -79,6 +79,11 @@ simpleCookie.Cookie.setCookie(cookie);
 
 ---
 
+## [Types](https://github.com/nuka9510/simple-cookie/wiki/Types)
+* `@nuka9510/simple-cookie`에서 사용되는 `type`들의 정의
+
+---
+
 ## [Classes](https://github.com/nuka9510/simple-cookie/wiki/Classes)
 
 > ### [Cookie](https://github.com/nuka9510/simple-cookie/wiki/Classes#cookie)
@@ -87,11 +92,6 @@ simpleCookie.Cookie.setCookie(cookie);
 >> #### [Instance properties](https://github.com/nuka9510/simple-cookie/wiki/Classes#instance-properties)
 >> #### [Instance methods](https://github.com/nuka9510/simple-cookie/wiki/Classes#instance-methods)
 >> #### [Static methods](https://github.com/nuka9510/simple-cookie/wiki/Classes#static-methods)
-
----
-
-## [Types](https://github.com/nuka9510/simple-cookie/wiki/Types)
-* `@nuka9510/simple-cookie`에서 사용되는 `type`들의 정의
 
 ---
 
