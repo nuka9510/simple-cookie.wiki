@@ -119,8 +119,10 @@ class Index {
   }
 
   init() {
-    document.querySelectorAll('[data-action="set-cookie-click"]').forEach((...arg) => { arg[0].addEventListener('click', this.onSetCookieClick); });
-    document.querySelectorAll('[data-action="pop-cookie-click"]').forEach((...arg) => { arg[0].addEventListener('click', this.onPopCookieClick); });
+    document.querySelectorAll('[data-action="set-cookie-click"]')
+            .forEach((...arg) => { arg[0].addEventListener('click', this.onSetCookieClick); });
+    document.querySelectorAll('[data-action="pop-cookie-click"]')
+            .forEach((...arg) => { arg[0].addEventListener('click', this.onPopCookieClick); });
   }
 
   onSetCookieClick(ev) {
