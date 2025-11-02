@@ -83,6 +83,10 @@ simpleCookie.Cookie.setCookie(cookie);
 
 > ### [Cookie](https://github.com/nuka9510/simple-cookie/wiki/Classes#cookie)
 > * `cookie`관리를 위해 사용할 객체
+>> #### [Constructor](https://github.com/nuka9510/simple-cookie/wiki/Classes#constructor)
+>> #### [Instance properties](https://github.com/nuka9510/simple-cookie/wiki/Classes#instance-properties)
+>> #### [Instance methods](https://github.com/nuka9510/simple-cookie/wiki/Classes#instance-methods)
+>> #### [Static methods](https://github.com/nuka9510/simple-cookie/wiki/Classes#static-methods)
 
 ---
 
