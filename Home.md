@@ -1,6 +1,6 @@
 # @nuka9510/simple-cookie - Wiki
 
-- simple cookie util for web front-end
+* simple cookie util for web front-end
 
 ---
 
@@ -50,19 +50,19 @@ npm i @nuka9510/simple-cookie
 
 ## Usage
 
-- js
+* js
 
 ```js
 simpleCookie.Cookie;
 ```
 
-- mjs
+* mjs
 
 ```js
 import { Cookie } from "@nuka9510/simple-cookie";
 ```
 
-- cjs
+* cjs
 
 ```js
 const simpleCookie = require('@nuka9510/simple-cookie');
@@ -73,18 +73,19 @@ simpleCookie.Cookie;
 ---
 
 ## [Types](https://github.com/nuka9510/simple-cookie/wiki/Types)
+
 * `@nuka9510/simple-cookie`에서 사용되는 `type`들의 정의
 
 ---
 
 ## [Classes](https://github.com/nuka9510/simple-cookie/wiki/Classes)
 
-> ### [Cookie](https://github.com/nuka9510/simple-cookie/wiki/Classes#cookie)
-> * `cookie`관리를 위해 사용할 객체
->> #### [Constructor](https://github.com/nuka9510/simple-cookie/wiki/Classes#constructor)
->> #### [Instance properties](https://github.com/nuka9510/simple-cookie/wiki/Classes#instance-properties)
->> #### [Instance methods](https://github.com/nuka9510/simple-cookie/wiki/Classes#instance-methods)
->> #### [Static methods](https://github.com/nuka9510/simple-cookie/wiki/Classes#static-methods)
+* **[Cookie](https://github.com/nuka9510/simple-cookie/wiki/Classes#cookie)**
+  * `cookie`관리를 위해 사용할 객체
+  * [Constructor](https://github.com/nuka9510/simple-cookie/wiki/Classes#constructor)
+  * [Instance properties](https://github.com/nuka9510/simple-cookie/wiki/Classes#instance-properties)
+  * [Instance methods](https://github.com/nuka9510/simple-cookie/wiki/Classes#instance-methods)
+  * [Static methods](https://github.com/nuka9510/simple-cookie/wiki/Classes#static-methods)
 
 ---
 
